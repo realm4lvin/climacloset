@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --color-primary: #046307;       /* Deep Emerald Brand Accent */
+  --color-bg: #FFFFFF;            /* Crisp White Background */
+  --color-surface: #F7F7F7;       /* Soft Off-White Card Surface */
+  --color-text: #111111;          /* Pitch Black Text */
+  --color-muted: #666666;         /* Secondary Gray */
+  --radius-pill: 9999px;          /* Pill-shaped buttons */
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+}
